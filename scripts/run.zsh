@@ -431,9 +431,6 @@ for arg in "${command[@]}"; do
       ( cd ../ansible && ansible-playbook -i "inventories/$network/inventory.ini" \
           --tags ethereum_inventory_web --limit bootnode playbook.yaml )
 
-      # Roll Dora so it re-pulls the updated validator-names inventory.
-      kubectl --context services -n "$prefix-$network" rollout restart deployment/dora
-
       # Commit ONLY the updated mapping to master. Passing the pathspec to
       # `git commit` makes a partial commit: it takes the working-tree content of
       # just this file and ignores the index, so any other modified or untracked
