@@ -11,7 +11,7 @@ creation_rules:
   # can open these files (and nothing else here) to create each network's
   # ingress users.
   - path_regex: (^|/)ingress\.sops\.yaml$
-    age: age1mzvjwqm3vqlq0v6lqgppadn9lwkzqssukehf5l784z346mph4uuqeu63pa
+    age: age1vt8w29gumdurclgvta9xct2qucrdw44nhs48ncl85qgdk9lxr9ssc0qcyl
     pgp: >-
       80DB2B4EF6CA4D9829C280605636BC0E08138A24,
       69F66EEA7AE36CCB77DDB8CA1BC39532FB4A2DBD,
@@ -24,7 +24,7 @@ creation_rules:
   # kubernetes/secrets.example.yaml). The age key is the one ArgoCD decrypts
   # them with when it renders the charts.
   - path_regex: (^|/)kubernetes/secrets\.sops\.yaml$
-    age: age1syfjqprf65g0g78nlmszv6upm9wzyfrk9rpd7zj458pv45rreunsk5e7x5
+    age: age1dtr57zc6mjn5lfeaqn60h2eqt33pek64njdtdw22uymuyphqxdqqwvaykn
     pgp: >-
       80DB2B4EF6CA4D9829C280605636BC0E08138A24,
       69F66EEA7AE36CCB77DDB8CA1BC39532FB4A2DBD,
