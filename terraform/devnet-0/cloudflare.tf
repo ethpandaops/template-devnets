@@ -66,7 +66,7 @@ resource "cloudflare_record" "server_record_ns" {
 # <network>.ethpandaops.io and *.<network>.ethpandaops.io, proxied by Cloudflare
 # to the cluster that runs the devnet's charts in kubernetes/<devnet>.
 locals {
-  tunnel_cname = "68eb8c26-dcfb-4f80-aab1-3263154e76f2.cfargotunnel.com"
+  tunnel_cname = "8961040b-7d4d-448d-8bae-67a2db47065a.cfargotunnel.com"
 }
 
 # Full names: an existing record imported into this state reads back with its
